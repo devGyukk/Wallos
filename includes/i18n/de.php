@@ -617,6 +617,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Abonnement erfolgreich gelöscht",
     "cannot_open_zip" => "Die Sicherungsdatei konnte nicht erstellt werden",
+    // Monthly payments page
+    "monthly_payments" => "Zahlungen des Monats",
+    "monthly_total" => "Monatssumme",
+    "already_debited" => "Bereits abgebucht",
+    "not_debited_yet" => "Noch nicht abgebucht",
+    "left_to_debit" => "Noch abzubuchen",
+    "no_payment_this_month" => "Keine Zahlung in diesem Monat",
 ];
 
 

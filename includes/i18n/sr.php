@@ -620,6 +620,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Претплата је успешно обрисана",
     "cannot_open_zip" => "Није могуће креирати датотеку резервне копије",
+    // Monthly payments page
+    "monthly_payments" => "Плаћања у месецу",
+    "monthly_total" => "Укупно за месец",
+    "already_debited" => "Већ скинуто",
+    "not_debited_yet" => "Још није скинуто",
+    "left_to_debit" => "Преостало за скидање",
+    "no_payment_this_month" => "Нема плаћања овог месеца",
 ];
 
 

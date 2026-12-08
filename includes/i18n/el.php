@@ -620,6 +620,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Η συνδρομή διαγράφηκε με επιτυχία",
     "cannot_open_zip" => "Δεν ήταν δυνατή η δημιουργία του αρχείου αντιγράφου ασφαλείας",
+    // Monthly payments page
+    "monthly_payments" => "Πληρωμές του μήνα",
+    "monthly_total" => "Μηνιαίο σύνολο",
+    "already_debited" => "Έχει χρεωθεί",
+    "not_debited_yet" => "Δεν έχει χρεωθεί ακόμα",
+    "left_to_debit" => "Απομένει να χρεωθεί",
+    "no_payment_this_month" => "Καμία πληρωμή αυτόν τον μήνα",
 ];
 
 

@@ -619,6 +619,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Đã xóa gói đăng ký thành công",
     "cannot_open_zip" => "Không thể tạo tệp sao lưu",
+    // Monthly payments page
+    "monthly_payments" => "Thanh toán trong tháng",
+    "monthly_total" => "Tổng hàng tháng",
+    "already_debited" => "Đã trừ tiền",
+    "not_debited_yet" => "Chưa trừ tiền",
+    "left_to_debit" => "Còn phải trừ",
+    "no_payment_this_month" => "Không có thanh toán tháng này",
 ];
 
 ?>

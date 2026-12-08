@@ -620,6 +620,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Підписку успішно видалено",
     "cannot_open_zip" => "Не вдалося створити файл резервної копії",
+    // Monthly payments page
+    "monthly_payments" => "Платежі за місяць",
+    "monthly_total" => "Усього за місяць",
+    "already_debited" => "Вже списано",
+    "not_debited_yet" => "Ще не списано",
+    "left_to_debit" => "Залишилося списати",
+    "no_payment_this_month" => "Немає платежів цього місяця",
 ];
 
 ?>

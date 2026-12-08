@@ -619,6 +619,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Langganan berhasil dihapus",
     "cannot_open_zip" => "Tidak dapat membuat berkas cadangan",
+    // Monthly payments page
+    "monthly_payments" => "Pembayaran bulan ini",
+    "monthly_total" => "Total bulanan",
+    "already_debited" => "Sudah didebit",
+    "not_debited_yet" => "Belum didebit",
+    "left_to_debit" => "Sisa yang akan didebit",
+    "no_payment_this_month" => "Tidak ada pembayaran bulan ini",
 ];
 
 ?>

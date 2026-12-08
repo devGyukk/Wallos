@@ -621,6 +621,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "구독이 삭제되었습니다",
     "cannot_open_zip" => "백업 파일을 만들 수 없습니다",
+    // Monthly payments page
+    "monthly_payments" => "이번 달 결제",
+    "monthly_total" => "월 합계",
+    "already_debited" => "출금 완료",
+    "not_debited_yet" => "아직 출금 안 됨",
+    "left_to_debit" => "출금 예정 잔액",
+    "no_payment_this_month" => "이번 달 결제 없음",
 ];
 
 

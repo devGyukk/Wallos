@@ -626,6 +626,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "サブスクリプションを削除しました",
     "cannot_open_zip" => "バックアップファイルを作成できませんでした",
+    // Monthly payments page
+    "monthly_payments" => "今月の支払い",
+    "monthly_total" => "月間合計",
+    "already_debited" => "引き落とし済み",
+    "not_debited_yet" => "未引き落とし",
+    "left_to_debit" => "引き落とし予定の残額",
+    "no_payment_this_month" => "今月の支払いなし",
 ];
 
 

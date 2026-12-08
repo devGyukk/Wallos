@@ -621,6 +621,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Subscripció eliminada correctament",
     "cannot_open_zip" => "No s'ha pogut crear el fitxer de còpia de seguretat",
+    // Monthly payments page
+    "monthly_payments" => "Pagaments del mes",
+    "monthly_total" => "Total mensual",
+    "already_debited" => "Ja carregat",
+    "not_debited_yet" => "Encara no carregat",
+    "left_to_debit" => "Pendent de carregar",
+    "no_payment_this_month" => "Cap pagament aquest mes",
 ];
 
 

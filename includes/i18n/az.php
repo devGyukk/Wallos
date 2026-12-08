@@ -621,6 +621,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Abunəlik uğurla silindi",
     "cannot_open_zip" => "Ehtiyat nüsxə faylı yaradıla bilmədi",
+    // Monthly payments page
+    "monthly_payments" => "Aylıq ödənişlər",
+    "monthly_total" => "Aylıq cəm",
+    "already_debited" => "Artıq çıxılıb",
+    "not_debited_yet" => "Hələ çıxılmayıb",
+    "left_to_debit" => "Çıxılacaq qalıq",
+    "no_payment_this_month" => "Bu ay ödəniş yoxdur",
 ];
 
 

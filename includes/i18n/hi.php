@@ -618,6 +618,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "सब्सक्रिप्शन सफलतापूर्वक हटाया गया",
     "cannot_open_zip" => "बैकअप फ़ाइल नहीं बनाई जा सकी",
+    // Monthly payments page
+    "monthly_payments" => "मासिक भुगतान",
+    "monthly_total" => "मासिक कुल",
+    "already_debited" => "कट चुका है",
+    "not_debited_yet" => "अभी नहीं कटा",
+    "left_to_debit" => "कटना बाकी",
+    "no_payment_this_month" => "इस महीने कोई भुगतान नहीं",
 ];
 
 

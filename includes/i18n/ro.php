@@ -621,6 +621,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Abonamentul a fost șters cu succes",
     "cannot_open_zip" => "Fișierul de backup nu a putut fi creat",
+    // Monthly payments page
+    "monthly_payments" => "Plățile lunii",
+    "monthly_total" => "Total lunar",
+    "already_debited" => "Deja debitat",
+    "not_debited_yet" => "Încă nedebitat",
+    "left_to_debit" => "Rămas de debitat",
+    "no_payment_this_month" => "Nicio plată luna aceasta",
 ];
 
 

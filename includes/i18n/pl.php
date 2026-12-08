@@ -620,6 +620,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Subskrypcja została usunięta",
     "cannot_open_zip" => "Nie udało się utworzyć pliku kopii zapasowej",
+    // Monthly payments page
+    "monthly_payments" => "Płatności w miesiącu",
+    "monthly_total" => "Suma miesięczna",
+    "already_debited" => "Już pobrano",
+    "not_debited_yet" => "Jeszcze nie pobrano",
+    "left_to_debit" => "Pozostało do pobrania",
+    "no_payment_this_month" => "Brak płatności w tym miesiącu",
 ];
 
 

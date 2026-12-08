@@ -620,5 +620,12 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Abonnementet blev slettet",
     "cannot_open_zip" => "Sikkerhedskopifilen kunne ikke oprettes",
+    // Monthly payments page
+    "monthly_payments" => "Månedens betalinger",
+    "monthly_total" => "Månedlig total",
+    "already_debited" => "Allerede trukket",
+    "not_debited_yet" => "Endnu ikke trukket",
+    "left_to_debit" => "Mangler at blive trukket",
+    "no_payment_this_month" => "Ingen betaling denne måned",
 ];
 ?>

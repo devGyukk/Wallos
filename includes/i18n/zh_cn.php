@@ -641,6 +641,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "订阅已成功删除",
     "cannot_open_zip" => "无法创建备份文件",
+    // Monthly payments page
+    "monthly_payments" => "本月付款",
+    "monthly_total" => "每月总计",
+    "already_debited" => "已扣款",
+    "not_debited_yet" => "尚未扣款",
+    "left_to_debit" => "剩余待扣",
+    "no_payment_this_month" => "本月无付款",
 ];
 
 ?>

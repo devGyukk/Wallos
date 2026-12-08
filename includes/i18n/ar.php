@@ -621,6 +621,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "تم حذف الاشتراك بنجاح",
     "cannot_open_zip" => "تعذر إنشاء ملف النسخة الاحتياطية",
+    // Monthly payments page
+    "monthly_payments" => "مدفوعات الشهر",
+    "monthly_total" => "الإجمالي الشهري",
+    "already_debited" => "تم الخصم",
+    "not_debited_yet" => "لم يُخصم بعد",
+    "left_to_debit" => "المتبقي للخصم",
+    "no_payment_this_month" => "لا توجد دفعات هذا الشهر",
 ];
 
 

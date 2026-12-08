@@ -621,6 +621,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Az előfizetés sikeresen törölve",
     "cannot_open_zip" => "A biztonsági mentés fájlja nem hozható létre",
+    // Monthly payments page
+    "monthly_payments" => "Havi fizetések",
+    "monthly_total" => "Havi összesen",
+    "already_debited" => "Már levonva",
+    "not_debited_yet" => "Még nincs levonva",
+    "left_to_debit" => "Levonásra vár",
+    "no_payment_this_month" => "Ebben a hónapban nincs fizetés",
 ]; 
  
  

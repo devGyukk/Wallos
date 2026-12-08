@@ -621,6 +621,13 @@ $i18n = [
     // Messages used by the delete and backup endpoints
     "subscription_deleted" => "Předplatné bylo úspěšně smazáno",
     "cannot_open_zip" => "Nepodařilo se vytvořit soubor zálohy",
+    // Monthly payments page
+    "monthly_payments" => "Platby v měsíci",
+    "monthly_total" => "Měsíční součet",
+    "already_debited" => "Již strženo",
+    "not_debited_yet" => "Zatím nestrženo",
+    "left_to_debit" => "Zbývá strhnout",
+    "no_payment_this_month" => "Tento měsíc bez platby",
 ];
 
 
